@@ -30,7 +30,7 @@
 <li>App settings: language, theme, currencies, and reminder times.</li>
 <li>Exchange rates that were fetched, kept so that totals can be shown.</li>
 </ul>
-<p>The app does not send these entries to the developer. Device backup or transfer features may include app data, depending on your platform and settings. Android handles Android backups under its own settings and policies. The app itself does not operate those backup services.</p>
+<p>The app does not upload lesson names, people, schedules, amounts, payments, notes or meeting links. The selected app language is included in usage statistics as explained below. Device backup or transfer features may include app data, depending on your platform and settings. Android handles Android backups under its own settings and policies. The app itself does not operate those backup services.</p>
 <h2>Account</h2>
 <p>There is no account, no sign-in, and no phone number or email address is required.</p>
 <h2>Data security</h2>
@@ -50,15 +50,15 @@
 <p>On Android, the optional home-screen widget shows upcoming sessions and their item names. The widget reads the locally stored snapshot; it does not send that data to a server.</p>
 <h2>Advertising</h2>
 <p>The app has no ads. Advertising ID collection and advertising personalization are disabled in this release.</p>
-<h2>Optional usage statistics and crash reports</h2>
-<p>Versions with Firebase monitoring provide two independent switches in Settings, both off by default. Turning either on is optional; scheduling and payment records work without it.</p>
+<h2>Usage statistics and crash reports</h2>
+<p>Firebase Analytics and Firebase Crashlytics run automatically in versions that include monitoring. There is no in-app switch for these services.</p>
 <ul>
-<li>Firebase Analytics: when enabled, collects app interactions (fixed screen names and app sessions), the selected app language, app-instance identifiers and technical device/app information. Google Analytics can derive an approximate location, such as country or city, from the connection IP. Class Bell does not request GPS location. Analytics reports estimate active app installations rather than identifying named people.</li>
-<li>Firebase Crashlytics: when enabled, collects crash logs, stack traces, error categories, installation/session identifiers and technical device/app diagnostics. Our custom error reports replace raw exception messages with fixed categories; custom events do not contain item/person names, prices, payments, notes or meeting links.</li>
-<li>These services send diagnostic/usage information to Google over encrypted HTTPS. We use it to understand feature usage and fix errors. No advertising SDK, Google Ads link, developer user ID or advertising personalization is configured by this integration.</li>
-<li>You can disable each switch at any time. Disabling Analytics stops future custom events and resets the device&#39;s Analytics data; disabling Crashlytics stops custom crash reporting and deletes unsent reports. This does not automatically delete information already received by Google. Contact nanodevcoqueries@gmail.com with privacy questions; there is no app account to delete.</li>
+<li>Firebase Analytics collects app interactions using fixed screen names, app sessions, the selected app language, app-instance identifiers and technical device/app information. Google Analytics may derive an approximate location, such as country or city, from the connection IP. The app does not request GPS location. Counts estimate active app installations rather than named people.</li>
+<li>Firebase Crashlytics collects crash logs, stack traces, fixed error categories, installation/session identifiers and technical device/app diagnostics. Custom error reports replace raw exception messages with fixed categories. Custom events do not include item/person names, prices, payments, notes or meeting links.</li>
+<li>This information is sent to Google over encrypted HTTPS to measure feature usage and diagnose errors. The app has no advertising SDK, developer-assigned user ID or configured Google Ads link. Advertising ID collection, ad storage and ad personalization are disabled.</li>
+<li>Monitoring data is retained by the services according to the project&#39;s Firebase/Google Analytics retention settings and applicable terms. Uninstalling the app does not automatically delete reports already received by Google. For privacy questions or requests contact nanodevcoqueries@gmail.com. There is no app account to delete.</li>
 </ul>
-<p>Tracking records remain stored locally as described above. Optional statistics and diagnostic reports are separate from those records. Google processes service data under its Firebase/Google Analytics terms; retention and account-level settings are managed in the project&#39;s Google consoles.</p>
+<p>The tracked lesson and payment records remain on the device as described above. This privacy notice explains processing; it does not replace consent where applicable law requires consent.</p>
 <h2>Intended audience and children</h2>
 <p>The app is intended for users aged 15 and older, including students, parents, and other adults who manage lessons, appointments and payments. It is not intended for children under 15. A parent may enter another person&#39;s name or notes, so only enter information you are allowed to store. Such content is stored with the app data and may be included in Android backups or transfers as described above; the app does not send it to the developer.</p>
 <h2>Deleting data</h2>
