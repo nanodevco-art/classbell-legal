@@ -19,7 +19,7 @@
 <body>
 <article>
 <h1>Privacy policy — Class Bell</h1>
-<p>Last updated: 2026-12-13</p>
+<p>Last updated: 2026-12-14</p>
 <h2>Who is responsible for your data</h2>
 <p>Class Bell runs on your device. There is no account, and the developer does not operate a server that stores your data. For privacy questions, write to: nanodevcoqueries@gmail.com</p>
 <h2>Data you enter</h2>
@@ -53,8 +53,8 @@
 <h2>Usage statistics and crash reports</h2>
 <p>Firebase Analytics and Firebase Crashlytics run automatically in versions that include monitoring. There is no in-app switch for these services.</p>
 <ul>
-<li>Firebase Analytics collects app interactions using fixed screen names, app sessions, the selected app language, app-instance identifiers and technical device/app information. Google Analytics may derive an approximate location, such as country or city, from the connection IP. The app does not request GPS location. Counts estimate active app installations rather than named people.</li>
-<li>Firebase Crashlytics collects crash logs, stack traces, fixed error categories, installation/session identifiers and technical device/app diagnostics. Custom error reports replace raw exception messages with fixed categories. Custom events do not include item/person names, prices, payments, notes or meeting links.</li>
+<li>Firebase Analytics automatically records first opens, app opens, app updates, sessions and usage duration. Class Bell also sends fixed screen names (including editor steps) and the selected app language (<code>ar</code> or <code>en</code>). Google/Firebase receives a pseudonymous app-instance/installation identifier, app and SDK versions, device model and operating-system information. Google Analytics may derive approximate geography, such as country or city, from the connection IP. The app does not request GPS location. Class Bell does not record arbitrary button labels or send lesson/person names, prices, payments, notes or meeting links in Analytics events.</li>
+<li>Firebase Crashlytics sends crash stack traces, relevant app state, point-in-time device and operating-system metadata, a Crashlytics installation UUID and session identifiers. Class Bell may also submit non-fatal reports using fixed error categories and stack traces; it does not attach raw exception text or user-entered records to those reports. Firebase may use Analytics screen events as crash breadcrumbs immediately before a crash.</li>
 <li>This information is sent to Google over encrypted HTTPS to measure feature usage and diagnose errors. The app has no advertising SDK, developer-assigned user ID or configured Google Ads link. Advertising ID collection, ad storage and ad personalization are disabled.</li>
 <li>Monitoring data is retained by the services according to the project&#39;s Firebase/Google Analytics retention settings and applicable terms. Uninstalling the app does not automatically delete reports already received by Google. For privacy questions or requests contact nanodevcoqueries@gmail.com. There is no app account to delete.</li>
 </ul>
