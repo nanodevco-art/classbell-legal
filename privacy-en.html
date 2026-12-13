@@ -17,9 +17,9 @@
   </style>
 </head>
 <body>
-      <section id="en" lang="en" dir="ltr"><article>
+<article>
 <h1>Privacy policy — Class Bell</h1>
-<p>Last updated: 2026-12-07</p>
+<p>Last updated: 2026-12-13</p>
 <h2>Who is responsible for your data</h2>
 <p>Class Bell runs on your device. There is no account, and the developer does not operate a server that stores your data. For privacy questions, write to: nanodevcoqueries@gmail.com</p>
 <h2>Data you enter</h2>
@@ -36,7 +36,9 @@
 <h2>Data security</h2>
 <p>The app stores its database and settings in private app storage, isolated from other apps by the operating system. The app does not add its own encryption to the database or the JSON export. Device-managed backups are handled by your operating system and device settings; JSON files you export are readable by anyone who can access them. Share exported files only with places and people you trust.</p>
 <h2>Exchange rates (internet request)</h2>
-<p>To show totals in one currency, the app requests exchange rates from <strong>open.er-api.com</strong> (the source is credited on exchangerate-api.com). The app does not send your entered items or payments in this request. A network request necessarily exposes your IP address to the rate service, which may record it in server logs under its own policy.</p>
+<p>To show totals in one currency, the app requests reference rates for the currencies supported by the app against USD from the public <strong>Frankfurter API</strong>. The request does not include your country, selected display currency, tracked items, or payment records. Frankfurter states that it does not collect or log personal data, IP addresses, or request URLs; its public API uses Cloudflare for caching and DDoS protection, with aggregate traffic statistics. These are the provider&#39;s published practices; the app does not operate the rate service.</p>
+<h2>Legal pages</h2>
+<p>At app startup and when you open a legal page, the app may request the latest public privacy or terms files from GitHub Pages. Those requests use fixed public file paths and do not include your tracked items or payment records. The connection necessarily exposes its IP address to GitHub Pages, which says it logs and stores visitor IP addresses for security. Class Bell does not request the IP as a field, store it, or use it to infer location.</p>
 <h2>Notifications and reminders</h2>
 <p>Reminders are scheduled on your device. No notifications are sent from a server. They include the tracked item name; what appears on a locked screen depends on your phone&#39;s notification settings. Delivery while the app is closed depends on the phone&#39;s background and alarm settings, and is not guaranteed on every phone.</p>
 <h2>Sharing and backups</h2>
@@ -47,9 +49,18 @@
 <h2>Home-screen widget</h2>
 <p>On Android, the optional home-screen widget shows upcoming sessions and their item names. The widget reads the locally stored snapshot; it does not send that data to a server.</p>
 <h2>Advertising</h2>
-<p>The app has no ads and does not use tracking tools.</p>
-<h2>Children</h2>
-<p>The app is intended for adults managing appointments and payments, not directed to children under 13. A user may enter another person&#39;s name or notes, including information about a child, so only enter information you are allowed to store. Such content is stored with the app data and may be included in Android backups or transfers as described above; the app does not send it to the developer.</p>
+<p>The app has no ads. Advertising ID collection and advertising personalization are disabled in this release.</p>
+<h2>Optional usage statistics and crash reports</h2>
+<p>Versions with Firebase monitoring provide two independent switches in Settings, both off by default. Turning either on is optional; scheduling and payment records work without it.</p>
+<ul>
+<li>Firebase Analytics: when enabled, collects app interactions (fixed screen names and app sessions), the selected app language, app-instance identifiers and technical device/app information. Google Analytics can derive an approximate location, such as country or city, from the connection IP. Class Bell does not request GPS location. Analytics reports estimate active app installations rather than identifying named people.</li>
+<li>Firebase Crashlytics: when enabled, collects crash logs, stack traces, error categories, installation/session identifiers and technical device/app diagnostics. Our custom error reports replace raw exception messages with fixed categories; custom events do not contain item/person names, prices, payments, notes or meeting links.</li>
+<li>These services send diagnostic/usage information to Google over encrypted HTTPS. We use it to understand feature usage and fix errors. No advertising SDK, Google Ads link, developer user ID or advertising personalization is configured by this integration.</li>
+<li>You can disable each switch at any time. Disabling Analytics stops future custom events and resets the device&#39;s Analytics data; disabling Crashlytics stops custom crash reporting and deletes unsent reports. This does not automatically delete information already received by Google. Contact nanodevcoqueries@gmail.com with privacy questions; there is no app account to delete.</li>
+</ul>
+<p>Tracking records remain stored locally as described above. Optional statistics and diagnostic reports are separate from those records. Google processes service data under its Firebase/Google Analytics terms; retention and account-level settings are managed in the project&#39;s Google consoles.</p>
+<h2>Intended audience and children</h2>
+<p>The app is intended for users aged 15 and older, including students, parents, and other adults who manage lessons, appointments and payments. It is not intended for children under 15. A parent may enter another person&#39;s name or notes, so only enter information you are allowed to store. Such content is stored with the app data and may be included in Android backups or transfers as described above; the app does not send it to the developer.</p>
 <h2>Deleting data</h2>
 <ul>
 <li>Delete an item in the app to remove its data.</li>
@@ -57,6 +68,6 @@
 </ul>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the new version is published on the same page with a new date. For questions or requests about data stored by the app, contact nanodevcoqueries@gmail.com.</p>
-  </article></section>
-</body>
-</html>
+<p>The app uses Noto Emoji icons and the Alexandria font under open-source licences; their licence texts are included with the app.</p>
+  </article>
+</body></html>
